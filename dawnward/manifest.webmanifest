@@ -1,0 +1,1 @@
+{"name":"Dawnward","short_name":"Dawnward","description":"A roguelike deck builder battle game","start_url":"./","display":"standalone","background_color":"#0c0934","theme_color":"#0c0934","lang":"en","scope":"./","id":"./","orientation":"landscape","icons":[{"src":"icon-192.png","type":"image/png","sizes":"192x192"},{"src":"icon-512.png","type":"image/png","sizes":"512x512"}]}
